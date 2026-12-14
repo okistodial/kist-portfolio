@@ -1,30 +1,9 @@
-# KIST. — Personal Portfolio
+## AI Usage & Development Process
 
-A personal developer portfolio designed and developed by O'Neill Kistodial.
+AI-assisted tools were used throughout the development of this portfolio to support brainstorming, creative direction, code generation, troubleshooting, and learning.
 
-This website showcases my journey as a Computer Programming student, my interest in web development, creative design, and technology.
+Tools such as ChatGPT, Cursor AI, and GitHub Copilot helped explore design ideas, improve development workflows, and assist with problem-solving.
 
-## Built With
+However, the creative direction, design preferences, decisions, and overall vision behind this portfolio are my own. I actively participate in the development process, make adjustments, experiment with the code, and work to understand the technologies and techniques being used.
 
-- HTML5
-- CSS3
-- JavaScript
-
-## Features
-
-- Responsive design
-- Multi-page navigation
-- Custom dark-themed interface
-- Purple, blue, and violet gradient branding
-- Project showcase
-- Contact information
-
-## Development Process
-
-This portfolio is an ongoing project. AI-assisted tools are used for brainstorming, development assistance, troubleshooting, and learning throughout the process.
-
-## Author
-
-**O'Neill Kistodial**
-
-Portfolio project — 2026.
+**My goal isn't just to use AI to build things, but to learn how to build them myself while using AI as a tool to improve my workflow.**

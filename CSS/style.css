@@ -1475,8 +1475,8 @@ footer {
 
 .navbar .logo-mark {
     display: block;
-    width: 230px;
-    height: 110px;
+    width: 150px;
+    height: 72px;
     max-width: none;
     object-fit: contain;
 }
@@ -1506,8 +1506,8 @@ footer {
     }
 
     .navbar .logo-mark {
-        width: 165px;
-        height: 80px;
+        width: 125px;
+        height: 60px;
     }
 
     .nav-links {

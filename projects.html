@@ -3,152 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the projects of O'Neill Kistodial.">
     <title>Projects | O'Neill Kistodial</title>
-
     <link rel="stylesheet" href="CSS/style.css">
 </head>
-<body>
+
+<body class="projects-page">
 
     <header>
         <nav class="navbar">
-            <a href="index.html" class="logo" aria-label="KIST - Home">KIST.</a>
+            <a href="index.html" class="logo">
+                <img src="images/glowingKist.png" alt="KIST" class="logo-mark">
+            </a>
 
             <ul class="nav-links">
                 <li><a href="index.html">HOME</a></li>
                 <li><a href="about.html">ABOUT</a></li>
-                <li><a href="projects.html" class="active" aria-current="page">PROJECTS</a></li>
+                <li><a href="projects.html" class="active">PROJECTS</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="content-section projects-section">
+    <main class="projects-main">
 
-            <p class="section-label">MY WORK</p>
+        <section class="projects-showcase">
 
-            <h1 class="projects-heading">
-                Selected <span>Projects.</span>
-            </h1>
+            <div class="projects-heading">
+                <span class="section-label">MY WORK</span>
+                <h1>What I'm <span class="accent-text">Building</span></h1>
+                <p class="projects-subtitle">
+                    A collection of things I'm building, learning, and exploring.
+                </p>
+            </div>
 
-            <p class="projects-intro">
-                A collection of projects, experiments,
-                and things I'm building as I develop
-                my skills.
-            </p>
+            <div class="project-carousel">
 
-            <div class="projects-grid">
+                <button class="carousel-arrow carousel-arrow-left"
+                        type="button"
+                        aria-label="Previous project">
+                    &#10094;
+                </button>
 
-                <!-- PROJECT 01 -->
-                <article class="project-card">
-                    <div class="project-number">01 / PERSONAL PROJECT</div>
+                <div class="carousel-stage">
 
-                    <h2>Personal Portfolio</h2>
-
-                    <p>
-                        A personal developer portfolio built
-                        to showcase my work, skills, and
-                        journey into web development.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <div class="project-progress">
-                        <div class="progress-info">
-                            <span class="project-status">IN PROGRESS</span>
-                            <span class="progress-percentage">65%</span>
+                    <article class="carousel-card">
+                        <div class="project-art portfolio-art">
+                            <span class="art-orbit orbit-one"></span>
+                            <span class="art-orbit orbit-two"></span>
+                            <span class="art-wordmark">KIST.</span>
+                            <span class="art-caption">DIGITAL PORTFOLIO</span>
                         </div>
 
-                        <div
-                            class="progress-track"
-                            role="progressbar"
-                            aria-label="Personal Portfolio progress"
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                            aria-valuenow="65"
-                        >
-                            <div class="progress-fill" style="--progress: 65%;"></div>
+                        <div class="carousel-card-content">
+                            <div class="project-card-topline">
+                                <span>PROJECT 01</span>
+                                <span class="project-type">PERSONAL PROJECT</span>
+                            </div>
+
+                            <h2>Personal Portfolio</h2>
+                            <p>
+                                A personal space to showcase my work, development
+                                journey, and creative direction.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <div class="project-progress">
+                                <div class="progress-info">
+                                    <span class="project-status">IN PROGRESS</span>
+                                    <span class="progress-percentage">80%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="--progress: 80%"></div>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </article>
+                    </article>
 
-                <!-- PROJECT 02 -->
-                <article class="project-card">
-                    <div class="project-number">02 / UPCOMING</div>
-
-                    <h2>Coming Soon</h2>
-
-                    <p>
-                        Another project is in the works.
-                        More details will be added as
-                        development progresses.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>EXPLORING</span>
-                    </div>
-
-                    <div class="project-progress">
-                        <div class="progress-info">
-                            <span class="project-status">PLANNED</span>
-                            <span class="progress-percentage">0%</span>
-                        </div>
-
-                        <div
-                            class="progress-track"
-                            role="progressbar"
-                            aria-label="Upcoming project progress"
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                            aria-valuenow="0"
-                        >
-                            <div class="progress-fill" style="--progress: 0%;"></div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- PROJECT 03 -->
-                <article class="project-card">
-                    <div class="project-number">03 / UPCOMING</div>
-
-                    <h2>Coming Soon</h2>
-
-                    <p>
-                        New ideas, experiments, and
-                        projects will be featured here.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>EXPLORING</span>
-                    </div>
-
-                    <div class="project-progress">
-                        <div class="progress-info">
-                            <span class="project-status">PLANNED</span>
-                            <span class="progress-percentage">0%</span>
+                    <article class="carousel-card">
+                        <div class="project-art upcoming-art">
+                            <span class="upcoming-symbol">✳</span>
+                            <span class="art-caption">NEXT CREATION</span>
                         </div>
 
-                        <div
-                            class="progress-track"
-                            role="progressbar"
-                            aria-label="Upcoming project progress"
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                            aria-valuenow="0"
-                        >
-                            <div class="progress-fill" style="--progress: 0%;"></div>
+                        <div class="carousel-card-content">
+                            <div class="project-card-topline">
+                                <span>PROJECT 02</span>
+                                <span class="project-type">UPCOMING</span>
+                            </div>
+
+                            <h2>VALORANT ESPORTS WEBSITE<br>FOR ANALOG ESPORTS</h2>
+                            <h3>COMING SOON</h3>
+                            <p>
+                                A new project is taking shape. More details will
+                                be shared as development begins.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>EXPLORING</span>
+                            </div>
+
+                            <div class="project-progress">
+                                <div class="progress-info">
+                                    <span class="project-status">PLANNED</span>
+                                    <span class="progress-percentage">0%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="--progress: 0%"></div>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </article>
+                    </article>
+
+                    <article class="carousel-card">
+                        <div class="project-art future-art">
+                            <span class="future-symbol">+</span>
+                            <span class="art-caption">IN DEVELOPMENT</span>
+                        </div>
+
+                        <div class="carousel-card-content">
+                            <div class="project-card-topline">
+                                <span>PROJECT 03</span>
+                                <span class="project-type">UPCOMING</span>
+                            </div>
+
+                            <h2>Coming Soon</h2>
+                            <p>
+                                Another idea waiting to become something real.
+                                Stay tuned for what's next.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>EXPLORING</span>
+                            </div>
+
+                            <div class="project-progress">
+                                <div class="progress-info">
+                                    <span class="project-status">PLANNED</span>
+                                    <span class="progress-percentage">0%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="--progress: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <button class="carousel-arrow carousel-arrow-right"
+                        type="button"
+                        aria-label="Next project">
+                    &#10095;
+                </button>
 
             </div>
 
+            <div class="carousel-indicator">
+                <span class="carousel-current">01</span>
+                <span class="indicator-line"></span>
+                <span class="carousel-total">03</span>
+            </div>
+
+            <p class="carousel-hint">USE THE ARROW KEYS TO EXPLORE</p>
+
         </section>
+
     </main>
 
     <footer>
